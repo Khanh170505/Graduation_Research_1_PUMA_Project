@@ -191,7 +191,8 @@ python -m puma_research.cli rasterize-tissue `
 Python 3.10 or newer is required.
 
 ```powershell
-git clone https://github.com/Khanh170505/Graduation_Research_1_PUMA_Project.git
+git clone --recurse-submodules `
+  https://github.com/Khanh170505/Graduation_Research_1_PUMA_Project.git
 cd Graduation_Research_1_PUMA_Project
 
 python -m venv .venv
@@ -250,16 +251,20 @@ is a separate one-shot stage and is not included in the current public claim.
 ## Related Works
 
 `literature/` contains compact paper summaries. `Related_Works/` contains the
-paper catalog, benchmark protocol, per-method training notes, adapters, and
-setup scripts.
+paper catalog, benchmark protocol, per-method training notes, adapters, setup
+scripts, and pinned upstream source repositories.
 
-Large upstream repositories are not copied into this repository. They can be
-cloned into ignored `official/` directories:
+Available official repositories are linked as Git submodules at their audited
+commits. If this repository was cloned without `--recurse-submodules`, fetch
+them with:
 
 ```powershell
-powershell -ExecutionPolicy Bypass `
-  -File .\Related_Works\setup_official_repos.ps1
+git submodule update --init --recursive
 ```
+
+The submodule links preserve upstream authorship and history boundaries;
+checkpoints, generated logs, local modifications, and untracked files are not
+republished.
 
 Paper metrics remain under their original datasets and protocols. They are not
 treated as directly comparable with local PUMA fold metrics.

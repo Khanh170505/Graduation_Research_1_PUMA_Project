@@ -3,6 +3,8 @@
 
 # Root files
 !/.gitignore
+!/.gitattributes
+!/.gitmodules
 !/README.md
 !/pyproject.toml
 !/download_puma_dataset_parallel.py
@@ -28,6 +30,16 @@
 /Related_Works/**/.git/
 /Related_Works/**/__pycache__/
 /Related_Works/**/*.pyc
+
+# Pinned upstream source repositories are published as Git submodules.
+!/Related_Works/01_cellvitpp_nnunet_puma/official/
+!/Related_Works/01_cellvitpp_nnunet_puma/official/PUMA/
+!/Related_Works/02_auto_context_puma/official/
+!/Related_Works/02_auto_context_puma/official/PumaSubmit/
+!/Related_Works/05_hovernet_hovernext_reference/official/
+!/Related_Works/05_hovernet_hovernext_reference/official/hover_net/
+!/Related_Works/06_cellvitpp_reference/official/
+!/Related_Works/06_cellvitpp_reference/official/CellViT-plus-plus/
 
 # Curated method package and required support modules.
 !/src/
@@ -71,7 +83,10 @@
 !/scripts/predict_tissue.py
 !/scripts/evaluate_tissue_protocol_fold.py
 !/scripts/train_nuclei_composite.py
+!/scripts/train_nuclei.py
+!/scripts/train_nuclei_detector.py
 !/scripts/predict_nuclei_composite.py
+!/scripts/predict_nuclei_detector.py
 !/scripts/evaluate_nuclei_official_fold.py
 !/scripts/build_verified_oof_manifest.py
 !/scripts/audit_oof_manifest.py
@@ -109,7 +124,10 @@
 /tests/**
 !/tests/fixtures/
 !/tests/fixtures/official_evaluator_parity.json
+!/tests/fixtures/official_evaluator_parity_v2.json
+!/tests/fixtures/official_evaluator_parity_v3.json
 !/tests/test_checkpoint_fold_binding.py
+!/tests/test_foundation_oof_root_trust.py
 !/tests/test_h2_nested.py
 !/tests/test_nuclei_composite_producer.py
 !/tests/test_nuclei_context_artifact.py

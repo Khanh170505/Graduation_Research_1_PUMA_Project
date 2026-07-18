@@ -16,7 +16,10 @@ from puma_research.protocol_registry import (
     validate_local_scope,
 )
 from puma_research.tissue_metrics import micro_tissue_with_support
-from train_tissue import load_tissue_manifest
+try:
+    from scripts.train_tissue import load_tissue_manifest
+except ModuleNotFoundError:  # Direct script execution adds scripts/ to sys.path.
+    from train_tissue import load_tissue_manifest
 
 
 def main() -> None:

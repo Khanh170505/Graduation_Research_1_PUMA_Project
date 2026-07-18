@@ -39,4 +39,16 @@ Các script mặc định giả định repo chính ở `D:\PUMA` đã có:
 - `data/processed/tissue_masks/manifest_with_masks.csv`
 - checkpoint/prediction trong `runs/`, `predictions/`, `artifacts/`
 
+## Official source repositories
+
+Các repository upstream công khai được pin bằng Git submodule trong thư mục
+`official/`. Sau khi clone repository chính, tải đúng các commit đã audit bằng:
+
+```powershell
+git submodule update --init --recursive
+```
+
+Không copy checkpoint, logs, cache, local modification hoặc lịch sử `.git`
+của upstream vào repository chính.
+
 Nếu chạy từ máy khác, sửa biến `$PUMA_ROOT` trong từng `.ps1`.

@@ -1,0 +1,12 @@
+[submodule "Related_Works/01_cellvitpp_nnunet_puma/official/PUMA"]
+	path = Related_Works/01_cellvitpp_nnunet_puma/official/PUMA
+	url = https://github.com/TIO-IKIM/PUMA.git
+[submodule "Related_Works/02_auto_context_puma/official/PumaSubmit"]
+	path = Related_Works/02_auto_context_puma/official/PumaSubmit
+	url = https://github.com/NimaTorbati/PumaSubmit.git
+[submodule "Related_Works/05_hovernet_hovernext_reference/official/hover_net"]
+	path = Related_Works/05_hovernet_hovernext_reference/official/hover_net
+	url = https://github.com/vqdang/hover_net.git
+[submodule "Related_Works/06_cellvitpp_reference/official/CellViT-plus-plus"]
+	path = Related_Works/06_cellvitpp_reference/official/CellViT-plus-plus
+	url = https://github.com/TIO-IKIM/CellViT-plus-plus.git

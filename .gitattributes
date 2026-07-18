@@ -1,0 +1,24 @@
+# Keep provenance-bearing text byte-identical across Windows and Unix clones.
+*.json text eol=lf
+*.csv text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.ps1 text eol=crlf
+
+# These pinned evaluator files are verified against upstream byte hashes.
+vendor/puma_challenge_evaluator/track*/** binary !eol
+
+# Preserve opaque and media files byte-for-byte.
+*.tif binary
+*.tiff binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.mov binary
+*.pth binary
+*.pt binary
