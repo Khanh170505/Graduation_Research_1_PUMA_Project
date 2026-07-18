@@ -1,0 +1,43 @@
+tissue:
+  output_ids:
+    0: background
+    1: tissue_stroma
+    2: tissue_blood_vessel
+    3: tissue_tumor
+    4: tissue_epidermis
+    5: tissue_necrosis
+  geojson_to_output:
+    tissue_white_background: 0
+    tissue_stroma: 1
+    tissue_blood_vessel: 2
+    tissue_tumor: 3
+    tissue_epidermis: 4
+    tissue_necrosis: 5
+nuclei_track2:
+  classes:
+    - nuclei_tumor
+    - nuclei_lymphocyte
+    - nuclei_plasma_cell
+    - nuclei_histiocyte
+    - nuclei_melanophage
+    - nuclei_neutrophil
+    - nuclei_stroma
+    - nuclei_epithelium
+    - nuclei_endothelium
+    - nuclei_apoptosis
+nuclei_track1:
+  classes:
+    - nuclei_tumor
+    - nuclei_lymphocyte
+    - nuclei_other
+  collapse_from_track2:
+    nuclei_tumor: nuclei_tumor
+    nuclei_lymphocyte: nuclei_lymphocyte
+    nuclei_plasma_cell: nuclei_lymphocyte
+    nuclei_histiocyte: nuclei_other
+    nuclei_melanophage: nuclei_other
+    nuclei_neutrophil: nuclei_other
+    nuclei_stroma: nuclei_other
+    nuclei_epithelium: nuclei_other
+    nuclei_endothelium: nuclei_other
+    nuclei_apoptosis: nuclei_other

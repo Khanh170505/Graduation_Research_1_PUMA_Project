@@ -1,0 +1,11 @@
+torch
+torchvision
+segmentation-models-pytorch
+timm
+transformers
+huggingface_hub
+numpy
+pandas
+pillow
+tqdm
+

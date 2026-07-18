@@ -1,0 +1,73 @@
+{
+  "schema_version": "puma_official_evaluator_vendor_manifest_v1",
+  "retrieval_date": "2026-07-16",
+  "license_sha256": "24e46c399bbb182ee62746a11d15fe15cdb8f59ae44fb2b6cacb527c2f023cb3",
+  "tracks": [
+    {
+      "track": 1,
+      "repository_url": "https://github.com/tueimage/PUMA-challenge-eval-track1.git",
+      "commit": "931247b7afb85fb951ec8c9bab2b9ec97590a1d3",
+      "commit_timestamp": "2025-01-21T14:47:48+01:00",
+      "files": [
+        {
+          "upstream_relative_path": "eval_nuclei.py",
+          "sha256": "2f6b280cd5d65f8ec8049327275069c62b7ebd2bd3147d92d9575cfb535f5d92",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track1/eval_nuclei.py",
+          "role": "nuclei_matching_and_metrics"
+        },
+        {
+          "upstream_relative_path": "evaluate_tissue.py",
+          "sha256": "212ffb8b0920a11d6b8282dc65ae2b3d629452d8d92f2a91ddb88c92232997c2",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track1/evaluate_tissue.py",
+          "role": "tissue_metrics"
+        },
+        {
+          "upstream_relative_path": "evaluate.py",
+          "sha256": "b497771798bad0c5e9cf3a924e11ac7b82982ec534932cb750ebe22177f67656",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track1/evaluate.py",
+          "role": "roi_to_fold_aggregation_provenance",
+          "aggregation_provenance": "f1_scores_per_class[class_name] divided by num_files; macro is mean of those per-class values"
+        },
+        {
+          "upstream_relative_path": "LICENSE",
+          "sha256": "24e46c399bbb182ee62746a11d15fe15cdb8f59ae44fb2b6cacb527c2f023cb3",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track1/LICENSE",
+          "role": "license"
+        }
+      ]
+    },
+    {
+      "track": 2,
+      "repository_url": "https://github.com/tueimage/PUMA-challenge-eval-track2.git",
+      "commit": "ac4a69ce327f8f0d36e487ca0990ce9756671592",
+      "commit_timestamp": "2025-01-21T14:48:27+01:00",
+      "files": [
+        {
+          "upstream_relative_path": "eval_nuclei.py",
+          "sha256": "cf71d3bc8c035e4d29c7a091f9528021d7382c107008fc269bc3e405df308db7",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track2/eval_nuclei.py",
+          "role": "nuclei_matching_and_metrics"
+        },
+        {
+          "upstream_relative_path": "evaluate_tissue.py",
+          "sha256": "212ffb8b0920a11d6b8282dc65ae2b3d629452d8d92f2a91ddb88c92232997c2",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track2/evaluate_tissue.py",
+          "role": "tissue_metrics"
+        },
+        {
+          "upstream_relative_path": "evaluate.py",
+          "sha256": "a1e77290523bb4f12b359334eadefcb56886816f316c644082d624cfb6940053",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track2/evaluate.py",
+          "role": "roi_to_fold_aggregation_provenance",
+          "aggregation_provenance": "f1_scores_per_class[class_name] divided by num_files; macro is mean of those per-class values"
+        },
+        {
+          "upstream_relative_path": "LICENSE",
+          "sha256": "24e46c399bbb182ee62746a11d15fe15cdb8f59ae44fb2b6cacb527c2f023cb3",
+          "local_vendored_relative_path": "vendor/puma_challenge_evaluator/track2/LICENSE",
+          "role": "license"
+        }
+      ]
+    }
+  ]
+}

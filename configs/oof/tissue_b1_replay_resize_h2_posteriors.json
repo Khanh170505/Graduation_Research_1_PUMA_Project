@@ -1,0 +1,25 @@
+{
+  "mask_oof_manifest": "artifacts/oof/tissue_b1_replay_resize_h2_mask_oof_v3.json",
+  "posteriors": [
+    {
+      "fold": 0,
+      "posterior_path": "predictions/protocol_v1/tissue_b1_replay_resize_fold0_full_oof_posteriors_h2"
+    },
+    {
+      "fold": 1,
+      "posterior_path": "predictions/protocol_v1/tissue_b1_replay_resize_fold1_full_oof_posteriors_h2"
+    },
+    {
+      "fold": 2,
+      "posterior_path": "predictions/protocol_v1/tissue_b1_replay_resize_fold2_full_oof_posteriors_h2"
+    },
+    {
+      "fold": 3,
+      "posterior_path": "predictions/protocol_v1/tissue_b1_replay_resize_fold3_full_oof_posteriors_h2"
+    },
+    {
+      "fold": 4,
+      "posterior_path": "predictions/protocol_v1/tissue_b1_replay_resize_fold4_full_oof_posteriors_h2"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "puma_root": "D:/PUMA",
+  "processed_manifest": "D:/PUMA/data/processed/folds.csv",
+  "tissue_manifest": "D:/PUMA/data/processed/tissue_masks/manifest_with_masks.csv",
+  "predictions_root": "D:/PUMA/predictions",
+  "runs_root": "D:/PUMA/runs",
+  "related_works_root": "D:/PUMA/Related_Works"
+}
+

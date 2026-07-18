@@ -1,0 +1,22 @@
+{
+  "tissue_objects": {
+    "tissue_necrosis": 12,
+    "tissue_tumor": 637,
+    "tissue_stroma": 294,
+    "tissue_blood_vessel": 286,
+    "tissue_white_background": 15,
+    "tissue_epidermis": 48
+  },
+  "nuclei_objects": {
+    "nuclei_tumor": 57419,
+    "nuclei_apoptosis": 1850,
+    "nuclei_lymphocyte": 21643,
+    "nuclei_endothelium": 1701,
+    "nuclei_plasma_cell": 520,
+    "nuclei_stroma": 3856,
+    "nuclei_histiocyte": 7168,
+    "nuclei_melanophage": 695,
+    "nuclei_neutrophil": 366,
+    "nuclei_epithelium": 2211
+  }
+}

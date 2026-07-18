@@ -1,0 +1,27 @@
+protocol_version: puma_protocol_v1
+run_name: tissue_b1_replay_resize_fold0
+parent_run_id: tissue_b1_imagenet_init_fold0_full
+base_prediction_id: tissue_b1_replay_resize_fold0
+score_scope: fair_cv
+seed: 2026
+fold: 0
+model: unet
+encoder: efficientnet-b0
+encoder_weights: imagenet
+image_size: 512
+spatial_mode: resize
+tile_overlap: 128
+epochs: 20
+batch_size: 2
+learning_rate: 0.0003
+loss: dice_ce
+class_weight_power: 0.5
+max_class_weight: 6.0
+background_weight: 0.25
+rare_class_ids: [2, 4, 5]
+rare_sampler: presence
+rare_sample_boost: 2.0
+amp: true
+gradient_accumulation: 1
+deterministic: true
+
